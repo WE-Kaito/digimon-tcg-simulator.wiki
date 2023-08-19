@@ -25,6 +25,7 @@ Digimon TCG Simulator
 
 - Initially the starting player is chosen randomly and displayed. Then shuffled cards get distributed.
 - Each move is visible to the other player. Leaving the game will notify the opponent.
+
 Instructions:
 - ```Show Details:``` Press **card** will lock the information. (Pressing the full size image will clear the details section)
 - ```Draw:``` Press **deck** or **egg-deck**. (egg-deck will only set the top card to breeding zone if it's clear)
