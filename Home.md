@@ -24,7 +24,6 @@ Digimon TCG Simulator
 ## Game
 
 - Initially the starting player is chosen randomly and displayed. Then shuffled cards get distributed.
-- ! ```Bug:``` you may lose connection to the other player when entering the game.
 - Each move is visible to the other player. Leaving the game will notify the opponent.
 - Instructions:
 - - ```Show Details:``` Press **card** will lock the information. (Pressing the full size image will clear the details section)
