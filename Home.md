@@ -30,6 +30,7 @@ Instructions:
 - ```Show Details:``` Press **card** will lock the information. (Pressing the full size image will clear the details section)
 - ```Draw:``` Press **deck** or **egg-deck**. (egg-deck will only set the top card to breeding zone if it's clear)
 - ```Move card:``` Drag **card** to any **field** of *yours*. 
+- ```Show Inherited Effects:``` Hovering a **card** in ***battle area*** will list the inherited effects of all digivolution cards.
 - ```Add card to deck:``` Drag **card** to **deck**, **egg-deck** or **security** and press **⤋** or **⤊** to place it below or on top of your deck.
 - ```Attack:``` Drag **card** to *opponents* **battle area** or **security stack** to trigger attack indicator.
 - ```Suspend Tamer/Digimon:``` Pressing *own played* card twice will tilt it and shift color to indicate suspension.
