@@ -8,7 +8,7 @@ Digimon TCG Simulator
 - By pressing a card in the search area, its details are locked.
 - Drag Cards to your deck. Each card is limited to the official max count (restricted cards included).
 - Pressing the card inside your deck zone will remove it.
-- Currently, you can only save a full deck. Don't refresh while building.
+- Currently, you can only save a full deck and not refresh while building.
 
 ## Profile
 
