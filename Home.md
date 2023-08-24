@@ -16,11 +16,11 @@ Digimon TCG Simulator
 - Set your avatar and active deck. (! you need to have an active deck in order to play)
 
 ## Lobby
-- ! *to access you have to build a deck and set it ```active``` first!*
+- ! *to access you have to build a deck and set it **active** first!*
 - See all other players online in a list.
 - Connection is indicated in the top left corner.
 - Write and read messages in a global chat.
-- By pressing invite, both players are not listed anymore, as long as the invitation is pending.
+- By pressing **invite**, both players are not listed anymore, as long as the invitation is pending.
 
 ## Game
 
