@@ -13,7 +13,7 @@ Digimon TCG Simulator
 ## Profile
 
 - Edit decks by pressing on it. Deck is colored by the most prevalent color.
-- Set your avatar and active deck. (! you need to have an active deck in order to play)
+- Set your avatar and active deck.
 
 ## Lobby
 - ! *to access you have to build a deck and set it **active** first!*
