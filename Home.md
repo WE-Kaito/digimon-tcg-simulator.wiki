@@ -35,7 +35,7 @@ Instructions:
 - ```Digimon Area 6-10:``` Press the dots to switch between rows. "**!**" will indicate cards on non-visible row.
 - ```Show Inherited Effects:``` Hovering a **card** in ***battle area*** will list the inherited effects of all digivolution cards.
 - ```Add card to deck:``` Drag **card** to **deck**, **egg-deck** or **security** and press **⤋** or **⤊** to place it below or on top of your deck.
-- ```Attack:``` Drag **card** to *opponents* **battle area** or **security stack** to trigger attack indicator.
+- ```Attack:``` Drag **card** to *opponents* **battle area** or **security stack** to trigger attack indicator. (Cards of non-visible rows will only trigger sound)
 - ```Suspend Tamer/Digimon:``` Pressing *own played* card twice will tilt it and shift color to indicate suspension.
 - ```Set Memory:``` Press a count on memory bar.
 - ```Reveal top card from Security Stack:``` Press **Security Stack counter**
