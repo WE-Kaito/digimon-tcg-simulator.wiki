@@ -42,5 +42,6 @@ Instructions:
 - ```Send top deck card hidden to security:``` Press **⛊+1**
 - ```Search Security Stack:``` Press 🔎. Opponent will be notified!
 - ```Search Trash:``` Press any **trash** to open its content.
+- ```Chat:``` Press the **side bar** to open ingame-chat
 - ```Rematch:``` Send a request by pressing *opponents* **avatar**
 - ```Surrender:``` Open "Do you really want to surrender" by pressing *your* **avatar**
