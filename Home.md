@@ -48,7 +48,7 @@
 - ```Add card to deck:``` Drag **card** to **deck**, **egg-deck** or **security** and press **⤋** or **⤊** to place it below or on top of your deck.
 - ```Attack:``` Drag **card** to *opponents* **battle area** or **security stack** to trigger attack indicator. (Cards of non-visible rows will only trigger sound)
 - ```Suspend Tamer/Digimon:``` Pressing *own played* card twice will tilt it and shift color to indicate suspension.
-  - In the Tamer area, Digimon are attached to the last set tamer.
+  - In the Tamer area, Digimon are attached to the last set tamer and cannot be suspended.
 - ```Set Memory:``` Press a count on memory bar.
 
 ### Decks & Trash
