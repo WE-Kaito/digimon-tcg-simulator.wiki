@@ -1,6 +1,4 @@
-Digimon TCG Simulator
----
-# Features
+# Digimon TCG Simulator: **Features**
 
 ## Deckbuilder
 
@@ -9,11 +7,13 @@ Digimon TCG Simulator
 - Drag Cards to your deck. Each card is limited to the official max count (restricted cards included).
 - Pressing the card inside your deck zone will remove it.
 - Currently, you can only save a full deck and not refresh while building.
+- Currently, deck is only sorted automatically: Eggs -> Tamers -> Option -> Digimon by Level
 
 ## Profile
 
 - Edit decks by pressing on it. Deck is colored by the most prevalent color.
 - Set your avatar and active deck.
+- For a quick start, you already have 3 starter decks: [ST-7](https://digimoncardgame.fandom.com/wiki/ST-7:_Starter_Deck_Gallantmon), [ST-9](https://digimoncardgame.fandom.com/wiki/ST-9:_Starter_Deck_Ultimate_Ancient_Dragon) and [ST-14](https://digimoncardgame.fandom.com/wiki/ST-14:_Advanced_Deck_Set_Beelzemon)
 
 ## Lobby
 - ! *to access you have to build a deck and set it **active** first!*
@@ -27,21 +27,40 @@ Digimon TCG Simulator
 - Initially the starting player is chosen randomly and displayed. Then shuffled cards get distributed.
 - Each move is visible to the other player. Leaving the game will notify the opponent.
 
-Instructions:
-- ```Show Details:``` Press **card** will lock the information. (Pressing the full size image will clear the details section)
-- ```Draw:``` Press **deck** or **egg-deck**. (egg-deck will only set the top card to breeding zone if it's clear)
+**Instructions:**
+
+### General:
+- ```Rematch:``` Send a request by pressing *opponents* **avatar**
+- ```Surrender:``` Open "Do you really want to surrender" by pressing *your* **avatar**
+- ```Chat:``` Press the **side bar** to open ingame-chat, close it by pressing the arrows on the top.
+  - Starting player and each move of a card is also logged in the chat.
+- ```Mulligan:``` Press **mulligan** before moving any cards. Opponent's move will also cancel mulligan.
+  - Security Stack will also be replaced to follow the rules: Hand is served first, Security Stack second. 
+- ```Hatch Digi-Egg```: Press the **Egg-Deck** to send the top card to the **Breeding Area**.
+- ```Spawn Token```: Press the **Hackmon-Chip** to spawn a token card to the first free **Digimon Battle Area**.
+
+### Hand & Battle Area
+- ```Show Details:``` Pressing a **card** will lock the information. (Pressing the full size image will clear the details section)
 - ```Move card:``` Drag **card** to any **field** of *yours*. 
+  - Moving to the same stack will place the card on top. Cards will adopt the suspension state of the top card.
 - ```Digimon Area 6-10:``` Press the **dots** to switch between rows. "**!**" will indicate cards on non-visible row.
 - ```Show Inherited Effects:``` Hovering a **card** in ***battle area*** will list the inherited effects of all digivolution cards.
 - ```Add card to deck:``` Drag **card** to **deck**, **egg-deck** or **security** and press **⤋** or **⤊** to place it below or on top of your deck.
 - ```Attack:``` Drag **card** to *opponents* **battle area** or **security stack** to trigger attack indicator. (Cards of non-visible rows will only trigger sound)
 - ```Suspend Tamer/Digimon:``` Pressing *own played* card twice will tilt it and shift color to indicate suspension.
+  - In the Tamer area, Digimon are attached to the last set tamer.
 - ```Set Memory:``` Press a count on memory bar.
-- ```Reveal top card from Security Stack:``` Press **Security Stack counter**
+
+### Decks & Trash
+- ```Draw:``` Press **deck**.
+- ```Search Trash:``` Press any **trash** to open its content.
+- ```Trash top deck card:``` Press **↱**.
 - ```Reveal top card from deck:``` Press **👁️+1**
 - ```Send top deck card hidden to security:``` Press **⛊+1**
+
+### Security Stack
+- ```Reveal top card from Security Stack:``` Press **Security Stack counter**
 - ```Search Security Stack:``` Press 🔎. Opponent will be notified!
-- ```Search Trash:``` Press any **trash** to open its content.
-- ```Chat:``` Press the **side bar** to open ingame-chat
-- ```Rematch:``` Send a request by pressing *opponents* **avatar**
-- ```Surrender:``` Open "Do you really want to surrender" by pressing *your* **avatar**
+- ```Trash Top Security Card:``` Press 🗑️ ▲
+- ```Trash Top Security Card:``` Press 🗑️ ▼
+- ```Shuffle Security Stack:``` Press 🔄
