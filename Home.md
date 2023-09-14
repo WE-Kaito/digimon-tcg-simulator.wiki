@@ -38,6 +38,7 @@
   - Security Stack will also be replaced to follow the rules: Hand is served first, Security Stack second. 
 - ```Hatch Digi-Egg```: Press the **Egg-Deck** to send the top card to the **Breeding Area**.
 - ```Spawn Token```: Press the **Hackmon-Chip** to spawn a token card to the first free **Digimon Battle Area**.
+- ```Set Memory:``` Press a count on **memory bar**.
 
 ### Hand & Battle Area
 - ```Show Details:``` Pressing a **card** will lock the information. (Pressing the full size image will clear the details section)
@@ -49,7 +50,6 @@
 - ```Attack:``` Drag **card** to *opponents* **battle area** or **security stack** to trigger attack indicator. (Cards of non-visible rows will only trigger sound)
 - ```Suspend Tamer/Digimon:``` Pressing *own played* card twice will tilt it and shift color to indicate suspension.
   - In the Tamer area, Digimon are attached to the last set tamer and cannot be suspended.
-- ```Set Memory:``` Press a count on memory bar.
 
 ### Decks & Trash
 - ```Draw:``` Press **deck**.
