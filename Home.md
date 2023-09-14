@@ -16,7 +16,7 @@
 - For a quick start, you already have 3 starter decks: [ST-7](https://digimoncardgame.fandom.com/wiki/ST-7:_Starter_Deck_Gallantmon), [ST-9](https://digimoncardgame.fandom.com/wiki/ST-9:_Starter_Deck_Ultimate_Ancient_Dragon) and [ST-14](https://digimoncardgame.fandom.com/wiki/ST-14:_Advanced_Deck_Set_Beelzemon)
 
 ## Lobby 🌐
-- ! *to access you have to build a deck and set it **active** first!*
+- ! *to access you have to set an **active** deck first!*
 - See all other players online in a list.
 - Connection is indicated in the top left corner.
 - Write and read messages in a global chat.
