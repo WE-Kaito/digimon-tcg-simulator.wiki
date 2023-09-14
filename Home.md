@@ -20,6 +20,7 @@
 - See all other players online in a list.
 - Connection is indicated in the top left corner.
 - Write and read messages in a global chat.
+- Filter for friends using the search bar.
 - By pressing **invite**, both players are not listed anymore, as long as the invitation is pending.
 
 ## Game 🕹️
