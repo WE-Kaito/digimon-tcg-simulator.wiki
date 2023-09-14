@@ -1,6 +1,6 @@
 # Digimon TCG Simulator: **Features**
 
-## Deckbuilder
+## Deckbuilder 🎴
 
 - Initially fetches all cards available. It is recommended to only add cards after filtering.
 - By pressing a card in the search area, its details are locked.
@@ -9,20 +9,20 @@
 - Currently, you can only save a full deck and not refresh while building.
 - Currently, deck is only sorted automatically: Eggs -> Tamers -> Option -> Digimon by Level
 
-## Profile
+## Profile 👤
 
 - Edit decks by pressing on it. Deck is colored by the most prevalent color.
 - Set your avatar and active deck.
 - For a quick start, you already have 3 starter decks: [ST-7](https://digimoncardgame.fandom.com/wiki/ST-7:_Starter_Deck_Gallantmon), [ST-9](https://digimoncardgame.fandom.com/wiki/ST-9:_Starter_Deck_Ultimate_Ancient_Dragon) and [ST-14](https://digimoncardgame.fandom.com/wiki/ST-14:_Advanced_Deck_Set_Beelzemon)
 
-## Lobby
+## Lobby 🌐
 - ! *to access you have to build a deck and set it **active** first!*
 - See all other players online in a list.
 - Connection is indicated in the top left corner.
 - Write and read messages in a global chat.
 - By pressing **invite**, both players are not listed anymore, as long as the invitation is pending.
 
-## Game
+## Game 🕹️
 
 - Initially the starting player is chosen randomly and displayed. Then shuffled cards get distributed.
 - Each move is visible to the other player. Leaving the game will notify the opponent.
