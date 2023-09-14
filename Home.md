@@ -54,6 +54,7 @@
   - By dragging it outside the Main Battle Area, it will be removed from game.
 
 ### Decks & Trash
+- ```Put Card at Bottom /Top of Deck```: By dragging cards to **Deck/Egg Deck/Security Stack**, arrow-buttons will appear.
 - ```Draw:``` Press **deck**.
 - ```Hatch Digi-Egg```: Press the **Egg-Deck** to send the top card to the **Breeding Area**.
 - ```Search Trash:``` Press any **trash** to open its content.
