@@ -44,6 +44,7 @@
 - ```Show Details:``` Pressing a **card** will lock the information. (Pressing the full size image will clear details)
 - ```Move card:``` Drag **card** to any **field** of *yours*. 
   - Moving to the same stack will place the card on top. Cards will adopt the suspension state of the top card.
+  - By dragging cards to **Deck/Egg Deck/Security Stack**, arrow-buttons will appear, to put it to the top/bottom.
 - ```Digimon Area 6-10:``` Press the **dots** to switch between rows. "**!**" will indicate cards on non-visible row.
 - ```Show Inherited Effects:``` Hovering a **card** in ***battle area*** will list the inherited effects of all digivolution cards.
 - ```Add card to deck:``` Drag **card** to **deck**, **egg-deck** or **security** and press **⤋** or **⤊** to place it below or on top of your deck.
@@ -54,7 +55,6 @@
   - By dragging it outside the Main Battle Area, it will be removed from game.
 
 ### Decks & Trash
-- ```Put Card at Bottom /Top of Deck```: By dragging cards to **Deck/Egg Deck/Security Stack**, arrow-buttons will appear.
 - ```Draw:``` Press **deck**.
 - ```Hatch Digi-Egg```: Press the **Egg-Deck** to send the top card to the **Breeding Area**.
 - ```Search Trash:``` Press any **trash** to open its content.
