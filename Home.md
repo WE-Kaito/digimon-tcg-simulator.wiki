@@ -65,6 +65,8 @@
 ### Security Stack
 - ```Reveal top card from Security Stack:``` Press **Security Stack counter**
 - ```Search Security Stack:``` Press 🔎. Opponent will be notified!
-- ```Trash Top Security Card:``` Press 🗑️ ▲
-- ```Trash Top Security Card:``` Press 🗑️ ▼
+- ```Trash Top Security Card:``` Press 🗑️▲
+- ```Trash Bottom Security Card:``` Press 🗑️▼
+- ```Take Top Security Card:``` Press ✋🏻▲
+- ```Take Bottom Security Card:``` Press ✋🏻▼
 - ```Shuffle Security Stack:``` Press 🔄
