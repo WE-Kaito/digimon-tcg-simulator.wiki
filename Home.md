@@ -2,9 +2,9 @@
 
 ## Deckbuilder 🎴
 
-- Initially fetches all cards available. It is recommended to only add cards after filtering.
-- By pressing a card in the search area, its details are locked.
-- Drag Cards to your deck. Each card is limited to the official max count (restricted cards included).
+- Initially fetches all cards available. For performance reasons they are not shown before filtering.
+- By pressing a card in the search area, it gets added to the deck and its details are locked.
+- Each card is limited to the official max count (restricted cards currently not included).
 - Pressing the card inside your deck zone will remove it.
 - Currently, you can only save a full deck and not refresh while building.
 - Currently, deck is only sorted automatically: Eggs -> Tamers -> Option -> Digimon by Level
