@@ -1,5 +1,3 @@
-# Digimon TCG Simulator: **Features**
-
 ## Deckbuilder 🎴
 
 - Initially fetches all cards available. For performance reasons they are not shown before filtering.
