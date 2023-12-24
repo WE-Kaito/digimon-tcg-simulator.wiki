@@ -14,6 +14,7 @@
   - To fix the view on phones and screens < 1080p the Deckbuilder is now responsive and fills out the whole screen.
 - Added 9 more card sleeves by Drak.
 - Minor visual adjustments and technical fixes.
+
 From now on patchnotes are found here.
 
 ---
