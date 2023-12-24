@@ -7,7 +7,7 @@
 - New Card Details aiming for more accessibility
   - "Trivial" data is now found in the Details-Tab, to make space for the effects.
   - Written out colors
-  - Tooltip will inform you about the Type, Attribute, ACE-Overflow and <Keywords> of a card
+  - Tooltip will inform you about the Type, Attribute, ACE-Overflow and `<Keywords>` of a card
   - Rulings of a card linked in the Details and Keyword Rulings in tooltip.
 - Adjusted Deckbuilder
   - Filter by multiple colors, illustrator, effect text and ACE. (traits should now work as intended, too)
