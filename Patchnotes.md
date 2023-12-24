@@ -1,3 +1,23 @@
+## 24.12.2023 🎄
+
+- Replaced the Tamer/Delay zones by 5 small regular fields.
+- Implemented new card data provided by [Digimoncard.app](https://digimoncard.app/)
+  - origin is the [wiki](https://digimoncardgame.fandom.com/wiki/DigimonCardGame_Wiki), so if you notice wrong informations, just correct it there and wait for next auto update
+- New Card Details aiming for more accessibility
+  - "Trivial" data is now found in the Details-Tab, to make space for the effects.
+  - Written out colors
+  - Tooltip will inform you about the Type, Attribute, ACE-Overflow and <Keywords> of a card
+  - Rulings of a card linked in the Details and Keyword Rulings in tooltip.
+- Adjusted Deckbuilder
+  - Filter by multiple colors, illustrator, effect text and ACE. (traits should now work as intended, too)
+  - Export decks to PD (TTS but with unique card numbers for alt arts) and Text(not compatible with any import) format.
+  - To fix the view on phones and screens < 1080p the Deckbuilder is now responsive and fills out the whole screen.
+- Added 9 more card sleeves by Drak.
+- Minor visual adjustments and technical fixes.
+- From now on patchnotes are found here.
+
+---
+
 ## 31.10.2023
 
 - Choose one of 32 card sleeves made by Drak 
