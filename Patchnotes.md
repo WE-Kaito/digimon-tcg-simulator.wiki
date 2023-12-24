@@ -1,6 +1,7 @@
 ## 24.12.2023 🎄
 
 - Replaced the Tamer/Delay zones by 5 small regular fields.
+- Moved the Security Stack Buttons to right-click menu, to make space for the avatar and potentially new features. 
 - Implemented new card data provided by [Digimoncard.app](https://digimoncard.app/)
   - origin is the [wiki](https://digimoncardgame.fandom.com/wiki/DigimonCardGame_Wiki), so if you notice wrong informations, just correct it there and wait for next auto update
 - New Card Details aiming for more accessibility
