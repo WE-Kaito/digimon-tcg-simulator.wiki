@@ -11,7 +11,7 @@
   - Rulings of a card linked in the Details and Keyword Rulings in tooltip.
 - Adjusted Deckbuilder
   - Filter by multiple colors, illustrator, effect text and ACE. (traits should now work as intended, too)
-  - Export decks to PD (TTS but with unique card numbers for alt arts) and Text (no deck title) format.
+  - Export decks to PD (TTS but with unique card numbers for alt arts) and Text (for import: no deck title and select Text) format.
   - To fix the view on phones and screens < 1080p the Deckbuilder is now responsive and fills out the whole screen.
 - Added 9 more card sleeves by Drak.
 - Minor visual adjustments and technical fixes. (Might broke ingame mobile view more)
