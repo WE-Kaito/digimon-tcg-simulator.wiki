@@ -5,7 +5,7 @@
 - Added Security Stack buttons back in for touch devices.
 - Added Clear button to deckbuilder's search form.
 - Added restriction marker for searched cards. (eng format. Nothing final and may be incorrect)
-- Minor changes to cards in Deckbuilder.
+- Minor changes to cards in Deckbuilder (+ highlighted cardnumber on big image).
 - Back button on Deck Edit page now takes you back to profile.
 - You can now reload on Deck Edit page without "breaking" the cards.
 - experimental prevention of empty decks and cards not loading. (Can hardly test fixes for bugs I cannot recreate 😟)
