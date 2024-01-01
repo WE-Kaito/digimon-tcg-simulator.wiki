@@ -1,6 +1,7 @@
 ## 1.1.2024
 
 - Fixed bugs in card details and avatar reset.
+- Text import now ignoring title line when importing from dev
 - Changed scaling / scroll behavior of Game page. (For easier implementation expand/collapse chat was removed.)
 - Added Security Stack buttons back in for touch devices.
 - Added Clear button to deckbuilder's search form.
