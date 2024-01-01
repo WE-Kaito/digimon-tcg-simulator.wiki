@@ -1,3 +1,17 @@
+## 1.1.2024
+
+- Fixed bugs in card details and avatar reset.
+- Changed scaling / scroll behavior of Game page. (For easier implementation expandable chat function was removed.)
+- Added Security Stack buttons back in for touch devices.
+- Added Clear button to deckbuilder's search form.
+- Added restriction marker for searched cards. (eng format. Nothing final and may be incorrect)
+- Minor changes to cards in Deckbuilder.
+- Back button on Deck Edit page now takes you back to profile.
+- You can now reload on Deck Edit page without "breaking" the cards.
+- experimental prevention of empty decks and cards not loading. (Can hardly test fixes for bugs I cannot recreate 😟)
+
+---
+
 ## 24.12.2023 🎄
 
 - Replaced the Tamer/Delay zones by 5 small regular fields.
