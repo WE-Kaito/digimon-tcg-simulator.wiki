@@ -3,7 +3,7 @@
 - Fixed bugs in card details and avatar reset.
 - Tamers can be suspended anywhere in stack.
 - Text import now ignoring title line when importing from dev
-- Changed scaling / scroll behavior of Game page. (For easier implementation expand/collapse chat was removed.)
+- Changed scaling / scroll behavior of Game page. (For easier implementation expand/collapse chat was removed. Mobile should now work for most)
 - Added Security Stack buttons back in for touch devices.
 - Added Clear button to deckbuilder's search form.
 - Added restriction marker for searched cards. (eng format. Nothing final and may be incorrect)
