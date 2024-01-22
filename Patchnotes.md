@@ -1,3 +1,26 @@
+## 22.1.2024
+
+- Added Phases (can be skipped by clicking it): 
+  - Unsuspend Phase shows an "Unsuspend all"-Button. Ends automatically when no card is suspended.
+  - Draw Phase ends automatically after Drawing.
+  - Breeding Phase ends automatically after hatching or moving cards out of breeding area 
+  - Main Phase: Pass Turn on click (only with negative Memory)
+- Added "Phases" after indicating attack:
+  - Attack can only be initiated in own turn with suspended Digimon (unsuspended digimon will notify player, exception: BT12-083; Effect Pointer will come next Patch)
+  - "When Attacking" => "Counter > Block" (must be resolved by attacked player) => "Resolve Attack"
+- Added icon next to name, if connection is lost.
+- Added color scheme settings for ingame background to Profile Page
+- When requesting a rematch, you now propose who goes first.
+- Some Sleeves got updated by Drak + 2; Added 6 Avatars.
+- Taking cards from SS will not be shown in log
+- Fixed Card limit calculation in deck edit & display for 5+ of the same card
+- Fixed Cards not updating since last patch without manually deleting local storage
+- Fixed search form not clearing and renamed number and name placeholders, so it won't be recognized as credit card inputs
+- Replaced unsuspend sound (also, unsuspend and suspend sounds were switched for a while)
+- Fixed Dividers in Types
+
+---
+
 ## 1.1.2024
 
 - Fixed bugs in card details and avatar reset.
