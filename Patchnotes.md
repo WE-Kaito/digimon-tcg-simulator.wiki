@@ -1,4 +1,4 @@
-## 22.1.2024
+## 23.1.2024
 
 - Added Phases (can be skipped by clicking it): 
   - Unsuspend Phase shows an "Unsuspend all"-Button. Ends automatically when no card is suspended.
