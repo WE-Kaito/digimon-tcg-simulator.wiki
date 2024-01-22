@@ -13,6 +13,7 @@
 - When requesting a rematch, you now propose who goes first.
 - Some Sleeves got updated by Drak + 2; Added 6 Avatars.
 - Taking cards from SS will not be shown in log
+- Card information is now distributed in chunks all the time. Hopefully it fixes the bug that disconnects some users when entering game, without changing anything for others.
 - Fixed Card limit calculation in deck edit & display for 5+ of the same card
 - Fixed Cards not updating since last patch without manually deleting local storage
 - Fixed search form not clearing and renamed number and name placeholders, so it won't be recognized as credit card inputs
