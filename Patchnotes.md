@@ -1,6 +1,6 @@
 ## 28.1.2024
 
-- Fixed update logic: All moves are now a "single command" instead of sending the whole board. (most critical technical debt 🎉)
+- Fixed update logic: All moves are now a "single command" instead of sending the whole board. This should increase performance and greatly reduce desyncs, compared to last patch. (most critical technical debt 🎉)
 - Added loading times for initial distribution, mulligan and shuffling security stack until all data chunks have loaded for you / your opponent.
 - Added alternative _Attack_ Pointer for general declarations (+ it will now correctly interrupt). 
   - 🛈 If it's your main phase, a suspended Digimon will set attack phase to [When Attacking] with old style.
