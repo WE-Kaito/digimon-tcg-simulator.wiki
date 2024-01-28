@@ -13,9 +13,6 @@
   - the PD format option will provide an array similar to TTS but with the unique card number to identify alt arts.
   - You need to set the correct option when importing.
 
-- ⚠️Card Details (also found ingame) offer tooltips on orange <Keywords>, ACE, Attribute & card type.
-  - Tooltip explanations have the wiki's rulings pages linked to them. In card's **Details** Tab you'll also find the linked card rulings.
-
 ## Profile 👤
 
 - Edit decks by pressing on it. Deck is colored by the most prevalent color.
@@ -37,6 +34,9 @@
 - Each move is visible to the other player. Leaving the game will notify the opponent.
 - Sound effects for each move. Currently no volume settings.
 - On inital distribution, mulligan and shuffling SS a loading state will prevent clicks until both clients are synchronized.
+
+- ⚠️Card Details (also found in deckbuilder) offer tooltips on orange <Keywords>, ACE, Attribute & card type.
+  - Tooltip explanations have the wiki's rulings pages linked to them. In card's **Details** Tab you'll also find the linked card rulings.
 
 **Instructions:**
 
