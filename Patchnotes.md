@@ -1,3 +1,18 @@
+## 28.1.2024
+
+- Fixed update logic: All moves are now a "single command" instead of sending the whole board. (most critical technical debt 🎉)
+- Added loading times for initial distribution, mulligan and shuffling security stack until all data chunks have loaded for you / your opponent.
+- Added alternative _Attack_ Pointer for general declarations (+ it will now correctly interrupt). 
+  - 🛈 If it's your main phase, a suspended Digimon will set attack phase to [When Attacking] with old style.
+- Added general (logged) effect activation on right-click menu to own cards. (unlike attack pointer, chained activation not optimized yet)
+- Added general (logged) targeting effect on right-click menu to opponent cards. 
+  - 🛈 Opponent's hand cards will log the end of their id. (to prevent cheating some effects, sending cards from hand to either trash or deck will also have their id logged)
+- Fixed logic for offline-icon on name.
+- Cards with missing images available in deckbuilder, using the default cardback image. (Filtered them before to exclude broken alternative art cards)
+- Fixed display of settings in profile.
+
+---
+
 ## 23.1.2024
 
 - Added Phases (can be skipped by clicking it): 
