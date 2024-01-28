@@ -3,15 +3,25 @@
 - Initially fetches all cards available. For performance reasons they are not shown before filtering.
 - By pressing a card in the search area, it gets added to the deck and its details are locked.
 - Each card is limited to the official max count (restricted cards currently not included).
-- Pressing the card inside your deck zone will remove it.
+  - English formats restriction is indicated by an icon in the card search results. 
+- Pressing the card inside your deck zone will lock its details.
+- Inside the deck zone press ➕ / ➖ on the cards to add or remove them.
 - Currently, you can only save a full deck and not refresh while building.
 - Currently, deck is only sorted automatically: Eggs -> Tamers -> Option -> Digimon by Level
+
+- Export or import decks with common formats: TTS and Text format of digimoncard.dev
+  - the PD format option will provide an array similar to TTS but with the unique card number to identify alt arts.
+  - You need to set the correct option when importing.
+
+- ⚠️Card Details (also found ingame) offer tooltips on orange <Keywords>, ACE, Attribute & card type.
+  - Tooltip explanations have the wiki's rulings pages linked to them. In card's **Details** Tab you'll also find the linked card rulings.
 
 ## Profile 👤
 
 - Edit decks by pressing on it. Deck is colored by the most prevalent color.
-- Set your avatar and active deck.
+- Set your **avatar**, **card sleeve** and **active deck**.
 - For a quick start, you already have 2 starter decks: [ST-7](https://digimoncardgame.fandom.com/wiki/ST-7:_Starter_Deck_Gallantmon) and [ST-14](https://digimoncardgame.fandom.com/wiki/ST-14:_Advanced_Deck_Set_Beelzemon)
+- Edit your safety question and the ingame color scheme. 
 
 ## Lobby 🌐
 - ! *to access you have to set an **active** deck first!*
@@ -26,17 +36,20 @@
 - Initially the starting player is chosen randomly and displayed. Then shuffled cards get distributed.
 - Each move is visible to the other player. Leaving the game will notify the opponent.
 - Sound effects for each move. Currently no volume settings.
+- On inital distribution, mulligan and shuffling SS a loading state will prevent clicks until both clients are synchronized.
 
 **Instructions:**
 
 ### General:
-- ```Rematch:``` Send a request by pressing *opponents* **avatar**
+- ```Rematch:``` Send a request by pressing *opponents* **avatar** and declare wheter you want to go first or not.
 - ```Surrender:``` Open "Do you really want to surrender" by pressing *your* **avatar**
-- ```Chat:``` Press the **side bar** to open ingame-chat, close it by pressing the arrows on the top.
-  - Starting player and each move of a card is also logged in the chat.
-- ```Mulligan:``` Press **mulligan** before moving any cards. Opponent's move will also cancel mulligan.
+- ```Chat:``` Starting player and moves are logged automatically. Targeting opponents hand cards will log its id for certain effects.
+- ```Mulligan:``` Press **[N]** before moving any cards.
   - Security Stack will also be replaced to follow the rules: Hand is served first, Security Stack second. 
 - ```Set Memory:``` Press a count on **memory bar**.
+- ```Phases:``` Phases can be advanced by clicking the phase display. In Main Phase you can ```pass turn``` after setting a negative memory.
+  - Unsuspend Phase provides an ```Unsuspend all``` button.
+  - Automatically proceeds, when: Unsuspend > All cards are unsuspended | Draw > Draw a card | Breeding > Hatching egg or moving cards out of breeding area 
 
 ### Hand & Battle Area
 - ```Show Details:``` Pressing a **card** will lock the information. (Pressing the full size image will clear details)
@@ -45,20 +58,25 @@
   - By dragging cards to **Deck/Egg Deck/Security Stack**, arrow-buttons will appear, to put it to the top/bottom.
 - ```Digimon Area 6-10:``` Press the **dots** to switch between rows. "**!**" will indicate cards on non-visible row.
 - ```Show Inherited Effects:``` Hovering a **card** in ***battle area*** will list the inherited effects of all digivolution cards.
-- ```Add card to deck:``` Drag **card** to **deck**, **egg-deck** or **security** and press **⤋** or **⤊** to place it below or on top of your deck.
-- ```Attack:``` Drag **card** to *opponents* **battle area** or **security stack** to trigger attack indicator. 
+- ```Add card to Security or Egg Deck:``` Drag **card** to **SS/Eggs** and press **⤋** or **⤊** to place it below or on top.
+- ```Add card to Deck:``` Drag **card** to either the deck or the deck bottom-zone 
+- ```Effect Pointer:``` Drag **card** to *opponents* **battle area** or **security stack** to trigger effect indicator.
+  - ```Attack Pointer:``` Triggering the pointer in your main phase with a suspended Digimon will use alternative pointer and trigger...
+    -  ```Attack Phases:``` **[When Attacking]** -> **[Counter > Block]** (*must be advanced by opponent*) -> **[Resolve Attack]**
 - ```Suspend Tamer/Digimon:``` Pressing *own played* card twice will tilt it and shift color to indicate suspension.
-  - In the Tamer area, Digimon are attached to the last set tamer and cannot be suspended.
 - ```Spawn Token:``` Press the **Hackmon-Chip** to spawn a token card to the first free **Digimon Battle Area**. 
   - By dragging it outside the Main Battle Area, it will be removed from game.
+- ```General Effect activation:``` **Right click** -> **Activate Effect🔥** on a card in your BA to trigger sound, animation & log entry
+- ```General Targeting opponent card:``` **Right click** -> **Target Card🎯** on a card in opponents BA or Hand to trigger sound, animation & log-entry 
 
 ### Decks & Trash
 - ```Draw:``` Press **deck**.
 - ```Hatch Digi-Egg```: Press the **Egg-Deck** to send the top card to the **Breeding Area**.
 - ```Search Trash:``` Press any **trash** to open its content.
-- ```Trash top deck card:``` Press **↱**.
-- ```Reveal top card from deck:``` Press **👁️+1**
-- ```Send top deck card hidden to security:``` Press **⛊+1**
+- ```Trash top deck card:``` Press 🗑️↑.
+- ```Reveal top card from deck:``` Press **✦**
+- ```Send top deck card hidden to security:``` Press **⛊+**
+- ```Reveal bottom Deck Card:``` **Right click** on Deck -> **Reveal Bottom Card ↻**
 
 ### Security Stack
 - ```Reveal top card from Security Stack:``` Press **Security Stack counter**
