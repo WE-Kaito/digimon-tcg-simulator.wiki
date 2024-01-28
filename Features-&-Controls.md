@@ -55,7 +55,8 @@
 - ```Show Details:``` Pressing a **card** will lock the information. (Pressing the full size image will clear details)
 - ```Move card:``` Drag **card** to any **field** of *yours*. 
   - Moving to the same stack will place the card on top. Cards will adopt the suspension state of the top card.
-  - By dragging cards to **Deck/Egg Deck/Security Stack**, arrow-buttons will appear, to put it to the top/bottom.
+  - Hovered cards in BA provide a stack icon that can be dragged to move the whole stack (starting from the icons card to the bottom).
+  - Under each card stack there is a small drop zone to move a card directly underneath a stack. 
 - ```Digimon Area 6-10:``` Press the **dots** to switch between rows. "**!**" will indicate cards on non-visible row.
 - ```Show Inherited Effects:``` Hovering a **card** in ***battle area*** will list the inherited effects of all digivolution cards.
 - ```Add card to Security or Egg Deck:``` Drag **card** to **SS/Eggs** and press **⤋** or **⤊** to place it below or on top.
