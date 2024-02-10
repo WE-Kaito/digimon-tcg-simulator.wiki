@@ -4,7 +4,11 @@
 - Added the ability to reconnect, if your opponent is still ingame. If so, Button will be displayed in the Lobby.
   - If a previously disconnected opponent returns, game state will be synchronized (log excluded)
 - Added population as lobby header (users ingame + in lobby)
-- (experimental) code cleanup (needs to be tested in deployment if this fixes crashes / lowers server load) 
+- Removed "opponent left" dialog
+- fixed vulnerability in registrations safety question
+- (experimental) code cleanup (needs to be tested in deployment if this fixes crashes / lowers server load)
+
+- in previous hot fix fallback case for missing alt art cards was added.
 
 ---
 
