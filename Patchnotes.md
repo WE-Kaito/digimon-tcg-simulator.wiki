@@ -1,3 +1,13 @@
+## 10.2.2024
+
+- Added Button to hide hand
+- Added the ability to reconnect, if your opponent is still ingame. If so, Button will be displayed in the Lobby.
+  - If a previously disconnected opponent returns, game state will be synchronized (log excluded)
+- Added population as lobby header (users ingame + in lobby)
+- (experimental) code cleanup (needs to be tested in deployment if this fixes crashes / lowers server load) 
+
+---
+
 ## 28.1.2024
 
 - Fixed update logic: All moves are now a "single command" instead of sending the whole board. This should increase performance and greatly reduce desyncs, compared to last patch. (most critical technical debt 🎉)
