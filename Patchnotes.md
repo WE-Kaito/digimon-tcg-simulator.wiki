@@ -1,3 +1,13 @@
+## 15.2.2024
+
+- Added alt art filter
+- Removed submit search button, it is now seaching on changing anything.
+- prevent multiple cards in the search
+- Fallback image now working on 
+- Technical updates. Thx to Rustywolf for enhancing local dev experience and pointing out security risks.
+
+---
+
 ## 10.2.2024
 
 - Added Button to hide hand
