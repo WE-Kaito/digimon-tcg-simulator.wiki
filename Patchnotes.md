@@ -3,7 +3,8 @@
 - Added alt art filter
 - Removed submit search button, it is now seaching on changing anything.
 - prevent multiple cards in the search
-- Fallback image now working on 
+- Fallback image now working on trash
+- enabled targeting for own cards
 
 🛈 Thx to Rustywolf for enhancing local dev experience and pointing out security risks.
 
