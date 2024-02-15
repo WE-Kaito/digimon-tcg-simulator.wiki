@@ -6,8 +6,6 @@
 - Fallback image now working on trash
 - enabled targeting own cards
 
-🛈 Thx to Rustywolf for enhancing local dev experience and pointing out security risks.
-
 ---
 
 ## 10.2.2024
