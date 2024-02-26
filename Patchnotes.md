@@ -1,10 +1,20 @@
-## 15.2.2024
+## 27.2.2024
 
 - Added alt art filter
-- Removed submit search button, it is now seaching on changing anything.
-- prevent multiple cards in the search
+- Removed submit search button, it is now searching on change.
+- prevent duplicate bug in the search
 - Fallback image now working on trash
 - enabled targeting own cards
+- Reworked Decks in Profile
+  - Reorder them by dragging. (order is saved in your browser's localstorage)
+  - Choose Sleeve for each deck.
+  - Choose Deck Image from the cards in your deck.
+  - Indicator wether EN and JP format is allowed (requires saving/updating existing decks to work) as preparation for Lobby rework at later date.
+  - Active Deck is now chosen in Lobby.
+- 11 new Sleeves by Drak
+Thx to Rustywolf for joining in investigating problems and fixing minor issues. Most important:
+  - Added Mute button on invitation dialog to prevent spamming
+  - fixed sound effect triggering for each card in a stack when a stack is moved
 
 ---
 
