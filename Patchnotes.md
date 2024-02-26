@@ -12,6 +12,7 @@
   - Indicator wether EN and JP format is allowed (requires saving/updating existing decks to work) as preparation for Lobby rework at later date.
   - Active Deck is now chosen in Lobby.
 - 11 new Sleeves by Drak
+
 Thx to Rustywolf for joining in investigating problems and fixing minor issues. Most important:
   - Added Mute button on invitation dialog to prevent spamming
   - fixed sound effect triggering for each card in a stack when a stack is moved
