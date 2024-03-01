@@ -1,6 +1,6 @@
 ## 27.2.2024
 
-- Added alt art filter
+- Added alt art filter to Search
 - Removed submit search button, it is now searching on change.
 - prevent duplicate bug in the search
 - Fallback image now working on trash
