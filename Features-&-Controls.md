@@ -21,7 +21,7 @@
 - Edit your safety question and the ingame color scheme. 
 
 ## Lobby 🌐
-- ! *to access you have to set an **active** deck first!*
+- ! set one of your decks for playing
 - See all other players online in a list.
 - Connection is indicated in the top left corner.
 - Write and read messages in a global chat.
