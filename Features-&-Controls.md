@@ -4,7 +4,7 @@
 - By pressing a card in the search area, it gets added to the deck and its details are locked.
 - Each card is limited to the official max count (restricted cards currently not included).
   - English formats restriction is indicated by an icon in the card search results. 
-- Pressing the card inside your deck zone will lock its details.
+- Left click a card inside your deck or right click in searched will lock its details.
 - Inside the deck zone press ➕ / ➖ on the cards to add or remove them.
 - Currently, you can only save a full deck and not refresh while building.
 - Currently, deck is only sorted automatically: Eggs -> Tamers -> Option -> Digimon by Level
@@ -15,8 +15,8 @@
 
 ## Profile 👤
 
-- Edit decks by pressing on it. Deck is colored by the most prevalent color.
-- Set your **avatar**, **card sleeve** and **active deck**.
+- Rearrangable list of your decks. (Order is saved in browsers local storage) with metrics for color- and level distribution
+  - For each you can set a card back and choose 1 card to represent it in the deck list.
 - For a quick start, you already have 2 starter decks: [ST-7](https://digimoncardgame.fandom.com/wiki/ST-7:_Starter_Deck_Gallantmon) and [ST-14](https://digimoncardgame.fandom.com/wiki/ST-14:_Advanced_Deck_Set_Beelzemon)
 - Edit your safety question and the ingame color scheme. 
 
