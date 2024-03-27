@@ -1,3 +1,12 @@
+## 27.3.2024
+
+- Game start should be more reliable now.
+- Fixed scrollbars
+- Textinputs in Deckbuilder's search form will only search after a moment without input to fix the performance issue.
+- Fixed minor issue where specific cards would break the details view. (thx maquinas07 for pointing it out and provide fix)
+- If you enter Lobby without an active deck and set it there, the page will now reload to prevent confusion about empty player list.
+- second Leviamon replaced with Plesiomon card back
+
 ## 27.2.2024
 
 - Added alt art filter to Search
