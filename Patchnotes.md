@@ -1,3 +1,13 @@
+## 12.4.2024
+
+- Added multiple tokens
+- Added inherited effects card to card details.
+- Loading state should now be reset correctly when refreshig / starting new game
+- Prevent rejoin option if a previous opponent is still ingame
+- minor adjustments
+
+---
+
 ## 27.3.2024
 
 - Game start should be more reliable now.
@@ -6,6 +16,8 @@
 - Fixed minor issue where specific cards would break the details view. (thx maquinas07 for pointing it out and provide fix)
 - If you enter Lobby without an active deck and set it there, the page will now reload to prevent confusion about empty player list.
 - second Leviamon replaced with Plesiomon card back
+
+---
 
 ## 27.2.2024
 
