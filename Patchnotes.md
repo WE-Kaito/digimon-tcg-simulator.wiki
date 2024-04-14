@@ -1,3 +1,10 @@
+## 14.4.2024
+
+- Fix infinite loading in game (some deck matchups)
+- Add deckbuilder link-button to profile
+
+---
+
 ## 12.4.2024
 
 - Added multiple tokens
