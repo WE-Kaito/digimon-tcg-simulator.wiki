@@ -1,3 +1,12 @@
+## 20.4.2024
+
+- Add fallbacks for deleted cards that where previously in your deck. 
+  - From now on, cards should still be saved in the DB when they get deleted in API.
+- Add Modifiers: DP and Security Attack.
+- Update traits (SoC, LIBERATOR and Vortex Warriors).
+
+---
+
 ## 14.4.2024
 
 - Fix infinite loading in game (some deck matchups)
