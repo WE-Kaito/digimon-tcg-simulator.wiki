@@ -69,6 +69,7 @@
   - By dragging it outside the Main Battle Area, it will be removed from game.
 - ```General Effect activation:``` **Right click** -> **Activate Effect🔥** on a card in your BA to trigger sound, animation & log entry
 - ```General Targeting opponent card:``` **Right click** -> **Target Card🎯** on a card in opponents BA or Hand to trigger sound, animation & log-entry 
+- ```Add Modifiers:``` **Right click on DIGIMON** -> **Set Modifiers >>** and change your settings in the Submenu. They will be reflected on the card. 
 
 ### Decks & Trash
 - ```Draw:``` Press **deck**.
