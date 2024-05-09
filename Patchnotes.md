@@ -1,7 +1,7 @@
 ## 10.5.2024
 
 - Activate / Target inside trash
-- DP now permanently shown & modifiers on tamers "BT12-092", "BT17-087", "BT13-095", "BT13-099"#
+- DP now permanently shown & modifiers on tamers "BT12-092", "BT17-087", "BT13-095", "BT13-099"
 - Level and ACE are now highlighted on cards on the board
 - Added Keyword Tags to Modifiers
 - Updated sleeves: Default back in all colors and some new ones by Drak
