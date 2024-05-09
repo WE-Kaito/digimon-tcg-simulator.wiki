@@ -5,6 +5,7 @@
 - Level and ACE are now highlighted on cards on the board
 - Added Keyword Tags to Modifiers
 - Updated sleeves: Default back in all colors and some new ones by Drak
+- Added Vortex Warriors and Dragon of Courage as starter decks for new accounts.
 - minor fixes
 
 ---
