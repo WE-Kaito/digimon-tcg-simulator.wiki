@@ -100,10 +100,10 @@
 The Bot in Drasil is not completely automated.
 It will resolve effects during its own turn.
 However, you will need to use the commands below to resolve effects that affect the bot's card.
+
 You can type the commands below directly in the game chat while playing against the bot.
 
 The position X is identified in the following way on the field:
-
 ![positions](https://raw.githubusercontent.com/WE-Kaito/digimon-tcg-simulator/main/assets/bot-field.png)
 
 - **security check**: Perform a security check.
