@@ -28,7 +28,7 @@
 - Filter for friends using the search bar.
 - By pressing **invite**, both players are not listed anymore, as long as the invitation is pending.
 
-- ** drasilBot ** is a bot that behaves like a user and can be challenged if free. It is not fully automated, so please refer to the bot commands for now: 
+- ** drasilBot ** is a bot that behaves like a user and can be challenged if free. It is not fully automated, so please refer to the bot commands for now: https://github.com/WE-Kaito/digimon-tcg-simulator/wiki/Features-&-Controls#bot
 
 ## Game 🕹️
 
