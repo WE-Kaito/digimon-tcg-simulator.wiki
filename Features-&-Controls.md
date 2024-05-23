@@ -28,6 +28,8 @@
 - Filter for friends using the search bar.
 - By pressing **invite**, both players are not listed anymore, as long as the invitation is pending.
 
+- ** drasilBot ** is a bot that behaves like a user and can be challenged if free. It is not fully automated, so please refer to the bot commands for now: 
+
 ## Game 🕹️
 
 - Initially the starting player is chosen randomly and displayed. Then shuffled cards get distributed.
@@ -67,9 +69,11 @@
 - ```Suspend Tamer/Digimon:``` Pressing *own played* card twice will tilt it and shift color to indicate suspension.
 - ```Spawn Token:``` Press the **Hackmon-Chip** to spawn a token card to the first free **Digimon Battle Area**. 
   - By dragging it outside the Main Battle Area, it will be removed from game.
-- ```General Effect activation:``` **Right click** -> **Activate Effect🔥** on a card in your BA to trigger sound, animation & log entry
-- ```General Targeting opponent card:``` **Right click** -> **Target Card🎯** on a card in opponents BA or Hand to trigger sound, animation & log-entry 
-- ```Add Modifiers:``` **Right click on DIGIMON** -> **Set Modifiers >>** and change your settings in the Submenu. They will be reflected on the card. 
+- ```General Effect activation:``` **Right click** -> **Activate Effect🔥** on a card in your BA or Trash to trigger sound, animation & log entry
+- ```General Targeting opponent card:``` **Right click** -> **Target Card🎯** in BA, Hand or Trash to trigger sound, animation & log-entry 
+- ```Add Modifiers:``` **Right click on DIGIMON** -> **Set Modifiers >>** and change your settings in the Submenu. They will be reflected on the card.
+  - Maximum of 6 Keywords. Delete them by clicking on the Tag inside the menu.
+  - Reset all Modifiers by **Rickt click** -> **Reset Modifiers**
 
 ### Decks & Trash
 - ```Draw:``` Press **deck**.
@@ -88,3 +92,60 @@
 - ```Take Top Security Card:``` Press ✋🏻▲
 - ```Take Bottom Security Card:``` Press ✋🏻▼
 - ```Shuffle Security Stack:``` Press 🔄
+
+---
+
+### Bot
+
+The Bot in Drasil is not completely automated.
+It will resolve effects during its own turn.
+However, you will need to use the commands below to resolve effects that affect the bot's card.
+You can type the commands below directly in the game chat while playing against the bot.
+
+The position X is identified in the following way on the field:
+
+![positions](https://raw.githubusercontent.com/WE-Kaito/digimon-tcg-simulator/main/assets/bot-field.png)
+
+- **security check**: Perform a security check.
+
+- **delete X**: Delete the card at the X position.
+
+- **return bottom deck X**: Return the card at the X position at the bottom of the opponent deck.
+
+- **return top deck X**: Return the card at the X position at the top of the opponent deck.
+
+- **return hand X**: Return the card at the X position to the hand
+
+- **trash digivolution card X Y**: Trash the Y digivolution card, starting from the bottom from the digimon/tamer at position X.
+
+- **trash all digivolution cards X**: Trash all digivolution cards from the digimon/tamer at position X.
+
+- **trash top security X**: Trash top card of opponent security stack.
+
+- **trash bottom security X**: Trash bottom card of opponent security stack.
+
+- **place top security X**: Place the digimon or Tamer at position X at the top of the security stack.
+
+- **place bottom security X**: Place the digimon or Tamer at position X at the top of the security stack.
+
+- **reveal security X**: Reveal the X card of opponent security, starting from the top.
+
+- **reveal top deck**: Reveal the top card of the opponent deck.
+
+- **trash top deck**: Trash the top card of the opponent deck.
+
+- **play reveal X**: Play card from the revealed cards at position X, starting from left.
+
+- **trash reveal X**: Trash card from the revealed cards at position X, starting from left.
+
+- **stun X**: Make the digimon/tamer at position X unable to attack or block for the next turn.
+
+- **cant attack X**: Make the digimon/tamer at position X unable to attack for the next turn.
+
+- **cant block X**: Make the digimon/tamer at position X unable to block for the next turn.
+
+- **cant unsuspend X**: Make the digimon/tamer at position X unable unsuspend.
+
+- **cant suspend X**: Make the digimon/tamer at position X unable suspend.
+
+- **de-digivolve X Y**: De-Digivolve Y the Digimon at position X.
