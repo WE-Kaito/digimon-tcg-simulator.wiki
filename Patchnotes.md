@@ -15,7 +15,10 @@
 - Mobile view on Sleeve/Deck Image Modals.
 - Fetching of cards in Deckbuilder
 - Mother D-Reaper now treated as digimon (dp & modifiers)
+- Possibly fixed random application crashing, but could not reproduce for testing
 
+- Some code refactorings, updated dependencies and other minor fixes.
+- Updated Readme
 
 ---
 
