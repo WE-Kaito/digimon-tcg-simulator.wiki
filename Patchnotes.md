@@ -1,3 +1,24 @@
+## 9.6.2024
+
+**Added:**
+- SoundBar:
+  - Mute/Unmute all SFX on click.
+  - Radio with 2 (automatically shuffled) Playlists and most functions you would expect from a player.
+    - 12 Tracks by [@SadGatomon](https://www.youtube.com/@SadGatomon) and 20 original tracks created with AI.
+- Color Modifier: Add up to 3 colored dots above cards to indicate how the card is treated.
+- Security Stack Tooltip: See the card stack with face up cards, to enable BT18. 
+  - Arrow buttons (send face up) added accordingly
+- some new Avatars and Sleeves
+
+**Fixed:**
+- Console errors (keys, uncontrolled -> controlled, etc...)
+- Mobile view on Sleeve/Deck Image Modals.
+- Fetching of cards in Deckbuilder
+- Mother D-Reaper now treated as digimon (dp & modifiers)
+
+
+---
+
 ## 10.5.2024
 
 - Activate / Target inside trash
