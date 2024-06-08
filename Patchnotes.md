@@ -1,14 +1,15 @@
 ## 9.6.2024
 
 **Added:**
-- SoundBar:
+- Bot: Since the last update bot players using a Beelzemon deck were implemented by [@allesandrostagni](https://github.com/alessandrostagni). Check the [controls](https://github.com/WE-Kaito/digimon-tcg-simulator/wiki/Features-&-Controls#lobby-)!
+- Sound bar:
   - Mute/Unmute all SFX on click.
-  - Radio with 2 (automatically shuffled) Playlists and most functions you would expect from a player.
+  - "Radio" with 2 (automatically shuffled) Playlists and most functions you would expect from a player.
     - 12 Tracks by [@SadGatomon](https://www.youtube.com/@SadGatomon) and 20 original tracks created with AI.
 - Color Modifier: Add up to 3 colored dots above cards to indicate how the card is treated.
 - Security Stack Tooltip: See the card stack with face up cards, to enable BT18. 
   - Arrow buttons (send face up) added accordingly
-- some new Avatars and Sleeves
+- some new avatars and sleeves
 
 **Fixed:**
 - Console errors (keys, uncontrolled -> controlled, etc...)
@@ -17,7 +18,8 @@
 - Mother D-Reaper now treated as digimon (dp & modifiers)
 - Possibly fixed random application crashing, but could not reproduce for testing
 
-- Some code refactorings, updated dependencies and other minor fixes.
+Dev:
+- Some code refactorings, updated dependencies.
 - Updated Readme
 
 ---
