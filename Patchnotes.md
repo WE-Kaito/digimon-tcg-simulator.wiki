@@ -1,3 +1,11 @@
+## 15.7.2024
+
+- fixed auto-progressing multiple phases when triggering multiple times (e.g. hatching two eggs).
+- fixed particle bugs by reverting to old version
+- added Tokens: Familiar, Volée & Zerdrücken 
+
+---
+
 ## 9.6.2024
 
 **Added:**
