@@ -1,3 +1,34 @@
+
+
+## 24.12.2024 🎄
+
+- Christmas Theme (late but winter just started ☃️)
+
+Game:
+- All battle area fields are now visible. Cards dropped to the tamer zone will automatically be added to the bottom.
+- Stack-dragging is now to be toggled (breaks sometimes for a card which must be reset by single drag. still investigating this)
+- Draggable top trash card
+- 4 fields for dropping to security (top/bottom, face up/down)
+- Egg deck behaves like main deck
+- New responsive layout. **If things are not resizing corectly try fiddling with your window until it does. wip**
+- Long Press and dragging on mobile should now behave exactly like on desktop. (keep in mind, only areas without drag&drop-interactions allow scrolling)
+- Report Button: Reason and the chat history will be sent to the discord mods
+- Updated tokens. They are now in a dialog similar to the restart options. Hovering the buttons shows them in details.
+- Distinct SICK modifier to mark cards that are stunned/can't be interacted with 
+- visual improvements
+- Button to tilt the view. (experimental)
+
+Lobby: 
+- New responsive layout.
+- Quickplay
+- Room creation (+ password)  
+- Profile's Deck preview in lobby (currently only the sleeve and icon card can be directly edited)
+- ⚠ Bots temporarily not available due to the new lobby structure. We'll add them soon. 
+
+Thx to the people still playing on this platform and submitting feedback! There might be little *new* stuff fore the time span since the last update but the technical debt in the frontend code has been greatly reduced :)
+
+---
+
 ## 15.7.2024
 
 - fixed auto-progressing multiple phases when triggering multiple times (e.g. hatching two eggs).
