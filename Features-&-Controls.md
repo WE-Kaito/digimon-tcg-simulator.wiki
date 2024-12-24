@@ -32,6 +32,8 @@
 
 ## Game 🕹️
 
+⚠️Some information might be deprecated (24.12.2024)⚠️
+
 - Initially the starting player is chosen randomly and displayed. Then shuffled cards get distributed.
 - Each move is visible to the other player. Leaving the game will notify the opponent.
 - Sound effects for each move. Currently no volume settings.
