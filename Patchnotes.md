@@ -1,31 +1,34 @@
-
-
-## 24.12.2024 🎄
-
-- Christmas Theme (late but winter just started ☃️)
+## 31.05.2025
 
 Game:
-- All battle area fields are now visible. Cards dropped to the tamer zone will automatically be added to the bottom.
-- Stack-dragging is now to be toggled (breaks sometimes for a card which must be reset by single drag. still investigating this)
-- Draggable top trash card
-- 4 fields for dropping to security (top/bottom, face up/down)
-- Egg deck behaves like main deck
-- New responsive layout. **If things are not resizing corectly try fiddling with your window until it does. wip**
-- Long Press and dragging on mobile should now behave exactly like on desktop. (keep in mind, only areas without drag&drop-interactions allow scrolling)
-- Report Button: Reason and the chat history will be sent to the discord mods
-- Updated tokens. They are now in a dialog similar to the restart options. Hovering the buttons shows them in details.
-- Distinct SICK modifier to mark cards that are stunned/can't be interacted with 
-- visual improvements
-- Button to tilt the view. (experimental)
+- New design and fixed mobile view. (Not sure about the performance)
+- All main fields are now visible but reduced to 8 for their additional Link fields. 
+- Each card has now a state to track if it's face-up or face-down (including Hand). If not in SS the owner can still see its details.
+- Draggable top trash card.
+- Report Button: Reason and the chat history will be sent to the discord mods.
+- Updated tokens. The button now opens a dialog similar to the restart options. Hovering the buttons shows them in details.
+- Added visual effect modifier to mark cards that _can't be interacted with_ 
+- ingame settings: Toggle for dragging Stacks, Background Color, Details (full, inherited/linked only, no picture)
+- Sending to security is now inside Card's Context menu.
+- Egg deck behaves like main deck.
+- You can inspect each field and open them as a dialog, so big stacks are no problem.
+- Draggings cards is now visually simulated.
+
+Deckbuilder:
+- New design and layout.
+- now deck and name are consistently saved when reloading the page
+- Added search options for Appmon.
 
 Lobby: 
-- New responsive layout.
+- New home route! Removed the main menu and separated Decks from Profile Page.
+- New design and responsive layout.
 - Quickplay
 - Room creation (+ password)  
-- Profile's Deck preview in lobby (currently only the sleeve and icon card can be directly edited)
-- ⚠ Bots temporarily not available due to the new lobby structure. We'll add them soon. 
+- Profile's Deck preview in lobby
 
-Thx to the people still playing on this platform and submitting feedback! There might be little *new* stuff fore the time span since the last update but the technical debt in the frontend code has been greatly reduced :)
+Improved Card Details and added link info + all traits and keywords up to BT22 should be correctly marked.
+
+Remaining Profile sections remains untouched for now.
 
 ---
 
