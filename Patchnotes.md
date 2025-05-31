@@ -13,6 +13,7 @@ Game:
 - Egg deck behaves like main deck.
 - You can inspect each field and open them as a dialog, so big stacks are no problem.
 - Basic Emotes (original digimon emotes welcome)
+- Updated Tokens (with original art by [765Nanami](https://x.com/765Nanami))
 - Draggings cards is now visually simulated.
 
 Deckbuilder:
