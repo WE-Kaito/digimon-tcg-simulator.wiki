@@ -12,6 +12,7 @@ Game:
 - Sending to security is now inside Card's Context menu.
 - Egg deck behaves like main deck.
 - You can inspect each field and open them as a dialog, so big stacks are no problem.
+- Basic Emotes (original digimon emotes welcome)
 - Draggings cards is now visually simulated.
 
 Deckbuilder:
