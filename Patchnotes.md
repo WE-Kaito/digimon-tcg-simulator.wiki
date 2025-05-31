@@ -6,14 +6,13 @@ Game:
 - Each card has now a state to track if it's face-up or face-down (including Hand). If not in SS the owner can still see its details.
 - Draggable top trash card.
 - Report Button: Reason and the chat history will be sent to the discord mods.
-- Updated tokens. The button now opens a dialog similar to the restart options. Hovering the buttons shows them in details.
+- Updated tokens (with original art by [765Nanami](https://x.com/765Nanami)). The button now opens a dialog similar to the restart options. Hovering the buttons shows them in details.
 - Added visual effect modifier to mark cards that _can't be interacted with_ 
 - ingame settings: Toggle for dragging Stacks, Background Color, Details (full, inherited/linked only, no picture)
 - Sending to security is now inside Card's Context menu.
 - Egg deck behaves like main deck.
-- You can inspect each field and open them as a dialog, so big stacks are no problem.
+- For better handling of big stacks, you can inspect each field and open it as a dialog.
 - Basic Emotes (original digimon emotes welcome)
-- Updated Tokens (with original art by [765Nanami](https://x.com/765Nanami))
 - Draggings cards is now visually simulated.
 
 Deckbuilder:
