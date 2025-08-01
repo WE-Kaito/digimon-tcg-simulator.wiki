@@ -1,3 +1,17 @@
+## 15.7.2024
+
+- - mulligan now waiting for both players to prevent mismatching board states
+- Add additional digimon battle area fields: 9 to 16.
+
+- fixes for instability and performance ongoing
+
+previous undocumented changes:
+- fixed search my digivolve cost in deckbuilder
+- add test mode 
+- add drop sections around security stack and remove context menu options
+
+---
+
 ## 31.05.2025
 
 Game:
