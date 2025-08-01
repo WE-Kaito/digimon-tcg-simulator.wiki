@@ -5,11 +5,12 @@
 - - refreshing / reconnecting will now always copy the whole board state of the opponent
 - - all backdrop-filter styles removed
 - Add additional digimon battle area fields: 9 to 16.
+- Quick start interval increased from 7 to 30 seconds + counter for people in queue
 
 previous undocumented changes:
 - fixed search my digivolve cost in deckbuilder
-- add test mode 
-- add drop sections around security stack and remove context menu options
+- added test mode 
+- added drop sections around security stack and remove context menu options
 
 ---
 
