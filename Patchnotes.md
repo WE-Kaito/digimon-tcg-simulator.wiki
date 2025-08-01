@@ -1,4 +1,4 @@
-## 15.7.2024
+## 01.08.2024
 
 - - mulligan now waiting for both players to prevent mismatching board states
 - Add additional digimon battle area fields: 9 to 16.
@@ -47,7 +47,7 @@ Remaining Profile sections remains untouched for now.
 
 ---
 
-## 15.7.2024
+## 15.07.2024
 
 - fixed auto-progressing multiple phases when triggering multiple times (e.g. hatching two eggs).
 - fixed particle bugs by reverting to old version
@@ -55,7 +55,7 @@ Remaining Profile sections remains untouched for now.
 
 ---
 
-## 9.6.2024
+## 09.06.2024
 
 **Added:**
 - Bot: Since the last update bot players using a Beelzemon deck were implemented by [@allesandrostagni](https://github.com/alessandrostagni). Check the [controls](https://github.com/WE-Kaito/digimon-tcg-simulator/wiki/Features-&-Controls#lobby-)!
@@ -81,7 +81,7 @@ Dev:
 
 ---
 
-## 10.5.2024
+## 10.05.2024
 
 - Activate / Target inside trash
 - DP now permanently shown & modifiers on tamers "BT12-092", "BT17-087", "BT13-095", "BT13-099"
@@ -93,7 +93,7 @@ Dev:
 
 ---
 
-## 20.4.2024
+## 20.04.2024
 
 - Add fallbacks for deleted cards that where previously in your deck. 
   - From now on, cards should still be saved in the DB when they get deleted in API.
@@ -102,14 +102,14 @@ Dev:
 
 ---
 
-## 14.4.2024
+## 14.04.2024
 
 - Fix infinite loading in game (some deck matchups)
 - Add deckbuilder link-button to profile
 
 ---
 
-## 12.4.2024
+## 12.04.2024
 
 - Added multiple tokens
 - Added inherited effects card to card details.
@@ -119,7 +119,7 @@ Dev:
 
 ---
 
-## 27.3.2024
+## 27.03.2024
 
 - Game start should be more reliable now.
 - Fixed scrollbars
@@ -130,7 +130,7 @@ Dev:
 
 ---
 
-## 27.2.2024
+## 27.02.2024
 
 - Added alt art filter to Search
 - Removed submit search button, it is now searching on change.
@@ -151,7 +151,7 @@ Thx to Rustywolf for joining in investigating problems and fixing minor issues. 
 
 ---
 
-## 10.2.2024
+## 10.02.2024
 
 - Added Button to hide hand
 - Added the ability to reconnect, if your opponent is still ingame. If so, Button will be displayed in the Lobby.
@@ -165,7 +165,7 @@ Thx to Rustywolf for joining in investigating problems and fixing minor issues. 
 
 ---
 
-## 28.1.2024
+## 28.01.2024
 
 - Fixed update logic: All moves are now a "single command" instead of sending the whole board. This should increase performance and greatly reduce desyncs, compared to last patch. (most critical technical debt 🎉)
 - Added loading times for initial distribution, mulligan and shuffling security stack until all data chunks have loaded for you / your opponent.
@@ -180,7 +180,7 @@ Thx to Rustywolf for joining in investigating problems and fixing minor issues. 
 
 ---
 
-## 23.1.2024
+## 23.01.2024
 
 - Added Phases (can be skipped by clicking it): 
   - Unsuspend Phase shows an "Unsuspend all"-Button. Ends automatically when no card is suspended.
@@ -204,7 +204,7 @@ Thx to Rustywolf for joining in investigating problems and fixing minor issues. 
 
 ---
 
-## 1.1.2024
+## 01.01.2024
 
 - Fixed bugs in card details and avatar reset.
 - Tamers can be suspended anywhere in stack.
