@@ -2,6 +2,7 @@
 
 - fixes for instability and performance ongoing
 - - mulligan now waiting for both players to prevent mismatching board states
+- - refreshing / reconnecting will now always copy the whole board state of the opponent
 - Add additional digimon battle area fields: 9 to 16.
 
 previous undocumented changes:
