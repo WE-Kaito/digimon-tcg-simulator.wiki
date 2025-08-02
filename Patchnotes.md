@@ -1,4 +1,4 @@
-## 01.08.2024
+## 01.08.2025
 
 - fixes for instability and performance ongoing
 - - mulligan now waiting for both players to prevent mismatching board states
