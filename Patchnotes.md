@@ -1,3 +1,10 @@
+## 15.08.2025
+
+- add temporary source for BT22 and EX10 (some card details might be incomplete or differ)
+- prevent simultaneous mulligan break game start
+
+---
+
 ## 01.08.2025
 
 - fixes for instability and performance ongoing
