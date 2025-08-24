@@ -1,7 +1,9 @@
 ## 24.08.2025
 
 - new feature: blocking users on profile page
+- change password now also available in profile
 - EX10 now from usual source (trade-off: some images are missing but the card data is complete)
+- no more chunking of card distributions to reduce errors. has to be tested on the server
 
 ---
 
