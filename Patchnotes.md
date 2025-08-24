@@ -1,6 +1,13 @@
+## 24.08.2025
+
+- new feature: blocking users on profile page
+- EX10 now from usual source (trade-off: some images are missing but the card data is complete)
+
+---
+
 ## 15.08.2025
 
-- add temporary source for BT22 and EX10 (some card details might be incomplete or differ)
+- add temporary source for EX10 (some card details might be incomplete or differ)
 - prevent simultaneous mulligan break game start
 
 ---
