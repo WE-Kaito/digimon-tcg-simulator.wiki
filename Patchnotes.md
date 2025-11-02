@@ -1,3 +1,30 @@
+## 02.11.2025
+
+- Fixed getting stuck in BOOTING.
+- Improvements to the Lobby's random disconnects and crashes.
+- Fixed the cause of crash-inducing server usage spikes by refactoring timers and quick-play queue in the backend.
+
+🛈 Needs to be tested in production. It might need some more adjustments.
+<br> 
+<br> 
+- Global chat is now persistent containing the last 500 messages.
+- Reimplemented button functionality for dropping a card to the security stack with new UI.
+- Top trash card is now draggable again.
+- Tokens are now persistent.
+- Replaced Tokens of WarGrowlmon, Taomon and Rapidmon by the ones from [765Nanami](https://x.com/765Nanami)
+- Traits and modifier keywords updated.
+- Moving a Stack now sends only one log message containing all cards.
+- Fixed dragging a stack on touch devices when using the toggle.
+- Swapped position of Attack Timing buttons.
+
+<br> 
+
+- Fixed an issue of discord's api cutting many reports.
+- Moderators are now able to suspend accounts on the page.
+- Moderators are now able to send messages to all chats, like announcing a restart.
+
+---
+
 ## 24.08.2025
 
 - new feature: blocking users on profile page
