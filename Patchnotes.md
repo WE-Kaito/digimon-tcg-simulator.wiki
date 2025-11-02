@@ -1,7 +1,7 @@
 ## 02.11.2025
 
 - Fixed getting stuck in BOOTING.
-- Improvements to the Lobby's random disconnects and crashes.
+- Improvements to the Lobby's random disconnects.
 - Fixed the cause of crash-inducing server usage spikes by refactoring timers and quick-play queue in the backend.
 
 🛈 Needs to be tested in production. It might need some more adjustments.
