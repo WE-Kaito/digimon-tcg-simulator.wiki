@@ -7,7 +7,7 @@
 🛈 Needs to be tested in production. It might need some more adjustments.
 <br> 
 <br> 
-- Global chat is now persistent containing the last 500 messages.
+- Global chat is now persistent up to 500 messages.
 - Reimplemented button functionality for dropping a card to the security stack with new UI.
 - Top trash card is now draggable again.
 - Tokens are now persistent.
