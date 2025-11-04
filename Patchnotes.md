@@ -2,7 +2,7 @@
 
 - added Hinakamuy token
 - added Context Menu actions to cards in Security Stack (activate, target, flip)
-- experimental changes to lobby cleanup logic
+- changes to lobby cleanup logic
 
 ## 02.11.2025
 
