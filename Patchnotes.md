@@ -11,7 +11,7 @@
 - There is a new option on creating a room "apply restrictions" and games cannot start when the chosen deck is not full or not compliant with applied restrictions.
 - Decks can be saved partially with at least 1 card.
 - Egg Cards now have a separate Sleeve that can be selected.
-- minor lobby styling changes
+- minor styling changes
 
 ## 04.11.2025
 
