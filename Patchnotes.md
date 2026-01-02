@@ -1,3 +1,17 @@
+## 02.01.2026
+
+- fixed a game breaking bug when putting a card to your deck
+- removed a bugged check that prevented you from using the app when you delete all possible decks including your active one. Removing active deck will also automatically pre-select another
+- fixed display of attack indicator to own security
+- fixed deck imports including BT22-079 & EX9-048
+- fixed DP calculation
+
+- replaced "...id" when moving hidden cars that might be needed for certain card effects by a marker context option for opponent cards (invisble to them and will automatically be removed when putting to a deck or when reordering hand)
+- replaced the EN/JP format tags based on the wiki's card information by a live check with the current ban list. New states (ready / includes restricted cards / not full) are now displayed.
+- There is a new option on creating a room "apply restrictions" and games cannot start when the chosen deck is not full or not compliant with applied restrictions.
+- Decks can be saved partially with at least 1 card.
+- Egg Cards now have a separate Sleeve that can be selected.
+
 ## 04.11.2025
 
 - added Hinakamuy token
