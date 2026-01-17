@@ -1,3 +1,10 @@
+## 17.01.2026
+
+- enable "EX11-027" 50 card rule in deckbuilder
+- add report functionality to global chat messages
+- fixed style of global chat messages to allow selecting the text
+- add more sleeves and avatars
+
 ## 02.01.2026
 
 - fixed a game breaking bug when putting a card to your deck
