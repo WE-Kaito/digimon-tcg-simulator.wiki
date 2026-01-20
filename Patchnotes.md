@@ -1,3 +1,9 @@
+## 20.01.2026
+
+- fix "Training" action, add 2 sleeves (moved Negamon to Eggs)
+- This release refactors the server board state tracking. "Randomly rerolled turns" should should decrease significantly. Real user feedback is needed to verify. 
+  However, occasional "missed" actions might still occur and need a page refresh, since the client does not verify whether the server received a message or not.
+
 ## 17.01.2026
 
 - enable "EX11-027" 50 card rule in deckbuilder
