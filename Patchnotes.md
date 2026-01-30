@@ -1,3 +1,8 @@
+## 30.01.2026
+
+- fix crash when right clicking cards in link fields
+- remove limit for dp and sec attack modifiers
+
 ## 20.01.2026
 
 - fix "Training" action, add 2 sleeves (moved Negamon to Eggs)
