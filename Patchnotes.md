@@ -1,3 +1,7 @@
+## 03.04.2026
+
+- _Digimon/Option_ cards should now be searchable in Deckbuilder and are now treated as _Digimon_ ingame.
+
 ## 30.01.2026
 
 - fix crash when right clicking cards in link fields
