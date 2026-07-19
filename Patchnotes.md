@@ -1,3 +1,29 @@
+## 19.07.2026
+
+### Features
+- **Online Player List in Lobby** — the lobby now shows a live list of players currently online.
+- **Direct Game Invites** — invite a specific user to a game directly from the chat/context menu and main menu.
+- **Chat Timestamps** — lobby chat messages now display timestamps.
+- **Taunt Feature** — cards can be marked/unmarked as "taunted" (💢) via the modifier menu, with new UI and test coverage.
+- **Stun Tamer Feature** — Tamer cards can now be marked/unmarked as stunned (SICK) from the context menu.
+
+### Cards & Content
+- **New card API field support** — added handling for `assembly`, `dualEffect`, `optionCardColourRequirement`, and `optionCardEffect` fields in card details/deckbuilder.
+- **New token cards** — added Kotenken and Paishu tokens, plus new token artwork (incl. Hinukamuy) by 765Nanami.
+- **New Digimon modifier keywords** — Ascension, Decode, Engage, Fragment, Guard, Ice Clad, and Progress added to the modifier menu.
+- **New traits** — BEATBREAK, DATA SQUAD, Game, Glowing Dawn, Social, and Tool.
+- **Updated keyword tooltips** — added tooltip descriptions for Ascension, Detach, Engage, and Guard.
+- **Updated restriction list** — updated restricted cards list for deck state check.
+
+### Fixes
+- **WebSocket synchronization** — significant rework of game WebSocket/board-state handling to fix game-state desync bugs.
+- **Unsuspend-all fix** — the "unsuspend all" action no longer unsuspends Digimon marked as SICK/summoning sick.
+- **Misleading import message** — corrected the deck import feedback message and related logic.
+
+### Developer / Infrastructure
+- **Python dev script** — added `run.py`, `docker-compose.dev.yml`, nginx config, and updated Dockerfiles + docs to streamline local development.
+
+
 ## 03.04.2026
 
 - _Digimon/Option_ cards should now be searchable in Deckbuilder and are now treated as _Digimon_ ingame.
