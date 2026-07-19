@@ -9,10 +9,12 @@
 
 ### Cards & Content
 - **New card API field support** — added handling for `assembly`, `dualEffect`, `optionCardColourRequirement`, and `optionCardEffect` fields in card details/deckbuilder.
-- **New token cards** — added Kotenken and Paishu tokens, plus new token artwork (incl. Hinukamuy) by 765Nanami.
-- **New Digimon modifier keywords** — Ascension, Decode, Engage, Fragment, Guard, Ice Clad, and Progress added to the modifier menu.
-- **New traits** — BEATBREAK, DATA SQUAD, Game, Glowing Dawn, Social, and Tool.
-- **Updated keyword tooltips** — added tooltip descriptions for Ascension, Detach, Engage, and Guard.
+- **Token cards added:** — Kotenken and Paishu + new token artwork (incl. Hinukamuy) by [765Nanami](https://x.com/765Nanami).
+- **Avatars added:** — Chiropmon and Pristimon by Drak.
+- **Sleeves added:** — Over 20 new artworks by Drak, Tico and gigadrillx.
+- **Modifier keywords added** — Ascension, Decode, Engage, Fragment, Guard, Ice Clad, and Progress added to the modifier menu.
+- **Traids added:** — BEATBREAK, DATA SQUAD, Game, Glowing Dawn, Social, and Tool.
+- **Keyword tooltips added:** — added tooltip descriptions for Ascension, Detach, Engage, and Guard.
 - **Updated restriction list** — updated restricted cards list for deck state check.
 
 ### Fixes
@@ -22,6 +24,7 @@
 
 ### Developer / Infrastructure
 - **Python dev script** — added `run.py`, `docker-compose.dev.yml`, nginx config, and updated Dockerfiles + docs to streamline local development.
+- **Removed hardcoded vite proxy target** - Add env `VITE_PROXY_TARGET` (e.g. `http://your.ip:8080`)
 
 
 ## 03.04.2026
