@@ -1,3 +1,29 @@
+## 24.08.2026
+
+### Features
+- **Effect Targeting** — reworked effect targeting: card details now show clickable effect timing labels ([On Play], [When Attacking], [When Digivolving]), which start a red targeting cursor for selecting a single target. Target/source highlights, arrows, animations, and game-log messages are synchronized between both players, inherited effects are attributed to their source card (e.g. "is using Koromon to target…"), and targeting can be cancelled via Escape, right-click, or clicking empty space. (#341, #345)
+- **Auto-detected Keywords** — the modifier menu now auto-detects keywords from the card text; keywords from inherited effects are placed on the top card of the stack. (#343)
+- **Immune Marker** — cards can now be marked/unmarked as "immune" (🛡) via the modifier menu.
+- **Player Status Display** — the lobby player list now shows what each player is doing (in lobby, in game room, in match, building decks, testing a deck), updated automatically when switching pages.
+- **Invite Rework** — "Invite to Play" buttons next to players in the lobby list, pending invites can now be cancelled (both from the list and the chat context menu), and cancelling clears the notification on the invitee's side. (#329)
+- **Mute Blocked Users** — messages from blocked users are hidden in the global lobby chat, room chats, and restored chat history (server messages stay visible). Blocking yourself is no longer possible.
+- **Dual Card Modifiers** — the Set/Clear Modifiers actions are now available for dual-typed Digimon/Option cards.
+
+### Fixes
+- **Quick Play** — the Quick Play button works reliably again: matching is attempted immediately when a player queues (instead of waiting for the 30s scheduler), the queue count updates instantly for everyone, closed/duplicate sessions no longer inflate the queue, the searching state is confirmed by the server, and you won't be matched against your previous opponent when someone else is waiting.
+- **Game Reconnection & Lobby Return** — major rework: direct navigation to /game without a confirmed game is blocked, disconnected players can only reconnect during a two-minute grace period, the "RETURN TO GAME" option disappears once a game was surrendered or ended, and stale game/lobby state is cleared when leaving, being kicked, or failing to rejoin.
+- **No Rematches After Surrender** — surrendered matches are properly destroyed on the server and can no longer be rejoined or rematched via the old reconnect button.
+- **Online Player Count** — the lobby's online counter now counts distinct players correctly (no more double-counting during lobby↔game transitions) and updates immediately instead of only every 5 seconds.
+- **Modifier Menu Layout** — the keyword list is now vertically scrollable, no longer overflows horizontally, and the menu height adapts to the viewport; background scrolling is disabled while it is open.
+- **Deck Test Page Crash** — fixed a crash ("destroy is not a function" / black screen) when opening the deck test page.
+
+### Cards & Content
+- fixed a second Jellymon sleeve copying the first one
+- Added Wankomon & Pristimon by **Drak**
+  -> With these final contributions, he is stepping away from the project. His artwork shaped the visual style of Drasil's customization. Thanks for all the original art!
+
+---
+
 ## 19.07.2026
 
 ### Features
@@ -26,15 +52,20 @@
 - **Python dev script** — added `run.py`, `docker-compose.dev.yml`, nginx config, and updated Dockerfiles + docs to streamline local development.
 - **Removed hardcoded vite proxy target** - Add env `VITE_PROXY_TARGET` (e.g. `http://your.ip:8080`)
 
+---
 
 ## 03.04.2026
 
 - _Digimon/Option_ cards should now be searchable in Deckbuilder and are now treated as _Digimon_ ingame.
 
+---
+
 ## 30.01.2026
 
 - fix crash when right clicking cards in link fields
 - remove limit for dp and sec attack modifiers
+
+---
 
 ## 20.01.2026
 
@@ -42,12 +73,16 @@
 - This release refactors the server board state tracking. "Randomly rerolled turns" should decrease significantly. Real user feedback is needed to verify. 
   However, occasional "missed" actions might still occur and need a page refresh, since the client does not verify whether the server received a message or not.
 
+---
+
 ## 17.01.2026
 
 - enable "EX11-027" 50 card rule in deckbuilder
 - add report functionality to global chat messages
 - fixed style of global chat messages to allow selecting the text
 - add more sleeves and avatars
+
+---
 
 ## 02.01.2026
 
@@ -65,11 +100,15 @@
 - moderators can now remove messages from global chat
 - minor styling changes
 
+---
+
 ## 04.11.2025
 
 - added Hinakamuy token
 - added Context Menu actions to cards in Security Stack (activate, target, flip)
 - potential fix for lobby cleanup logic
+
+---
 
 ## 02.11.2025
 
