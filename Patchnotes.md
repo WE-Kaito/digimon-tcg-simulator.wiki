@@ -1,11 +1,11 @@
 ## 24.08.2026
 
 ### Features
-- **Effect Targeting** — reworked effect targeting: card details now show clickable effect timing labels ([On Play], [When Attacking], [When Digivolving]), which start a red targeting cursor for selecting a single target. Target/source highlights, arrows, animations, and game-log messages are synchronized between both players, inherited effects are attributed to their source card (e.g. "is using Koromon to target…"), and targeting can be cancelled via Escape, right-click, or clicking empty space. (#341, #345)
-- **Auto-detected Keywords** — the modifier menu now auto-detects keywords from the card text; keywords from inherited effects are placed on the top card of the stack. (#343)
-- **Immune Marker** — cards can now be marked/unmarked as "immune" (🛡) via the modifier menu.
+- **Effect Targeting** — reworked effect targeting: card details now show clickable effect timing labels ([On Play], [When Attacking], [When Digivolving]), which start a red targeting cursor for selecting a single target. Target/source highlights, arrows, animations, and game-log messages are synchronized between both players, inherited effects are attributed to their source card (e.g. "is using Koromon to target…"), and targeting can be cancelled via Escape, right-click, or clicking empty space.
+- **Auto-detected Keywords** — the modifier menu now auto-detects keywords from the card text; keywords from inherited effects are placed on the top card of the stack.
+- **Immune Marker** — cards can now be marked/unmarked as "immune" (⛊₊) via the modifier menu.
 - **Player Status Display** — the lobby player list now shows what each player is doing (in lobby, in game room, in match, building decks, testing a deck), updated automatically when switching pages.
-- **Invite Rework** — "Invite to Play" buttons next to players in the lobby list, pending invites can now be cancelled (both from the list and the chat context menu), and cancelling clears the notification on the invitee's side. (#329)
+- **Invite Rework** — "Invite to Play" buttons next to players in the lobby list, pending invites can now be cancelled (both from the list and the chat context menu), and cancelling clears the notification on the invitee's side.
 - **Mute Blocked Users** — messages from blocked users are hidden in the global lobby chat, room chats, and restored chat history (server messages stay visible). Blocking yourself is no longer possible.
 - **Dual Card Modifiers** — the Set/Clear Modifiers actions are now available for dual-typed Digimon/Option cards.
 
