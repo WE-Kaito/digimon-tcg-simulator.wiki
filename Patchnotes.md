@@ -2,9 +2,9 @@
 
 ### Fixes
 - **Custom Rooms** — fixed players getting stuck in a custom room or having lobby buttons locked after a join attempt: leaving now works even if the room was already cleaned up, and the password dialog no longer leaves the lobby in a loading state.
-- **Lobby Chat Load Time** — chat history loads instantly again; the blocked-user filtering introduced last release caused one database lookup per message.
+- **Lobby Chat Load Time**
 - **Statuses on Security Cards** — cards placed into either security stack now have all temporary statuses (SICK, TAUNT, IMMUNE) and modifiers (DP, Security Attack, keywords, colors) cleared, and no longer inherit modifiers from the top security card.
-- **Auto Keyword Detection** — no longer triggers on Option, Tamer, Tamer/Digimon, or Digi-Egg cards; parameterized keywords like Succession ([Jupitermon]) are now displayed as just "Succession".
+- **Auto Keyword Detection** —  only triggers on "Digimon" cards; parameterized keywords like Succession ([Jupitermon]) are now displayed as just "Succession".
 - **Effect Trigger Buttons** — trigger labels such as [On Play] that appear nested inside another effect's text (e.g. Homeros) are no longer turned into separate clickable triggers.
 
 ---
