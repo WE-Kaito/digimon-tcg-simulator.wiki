@@ -1,20 +1,20 @@
 ## 26.09.2026
 
 ### Features
-- **Resolving Effects Indicator** — a new clock button above the emote button lets you signal "Resolving Effects" to your opponent; it shows in both players' event zones, each player's state is tracked independently, survives reconnects/refreshes, and is cleared when leaving, disconnecting, or starting a new game.
-- **Option Effects from Hand** — Option cards can now be activated directly from hand: clicking the effect timing starts targeting mode, the card is flipped for the opponent and placed into a free Tamer/Option field afterwards (or you get to pick a slot if none is free). Dual Digimon/Option cards keep using only their Option effect text.
-- **Room & Game Links** — custom rooms and games are now URL-addressable (`/game_room/<roomId>`, `/game/<gameId>`), so a room can be shared or re-opened via link.
-- **Security Attack Modifiers from Keywords** — standalone Security Attack keywords (e.g. "Security Attack +1", "S.Atk -1") are now converted into numeric Security Attack modifiers, summed across main and inherited effects, and combined with manually set modifiers instead of showing as keyword badges. Partition (...) and Decoy (...) keywords are shown as compact labels.
+- **Resolving Effects Button** — a new clock button above the emotes lets you show your opponent that you are still resolving effects.
+- **Option Effects from Hand** — Option cards can now be activated directly from hand; the card is revealed and placed into a Tamer/Option field afterwards.
+- **Room & Game Links** — custom rooms and games now have their own URL and can be shared or re-opened via link.
+- **Security Attack from Keywords** — Security Attack keywords are now shown as a Security Attack modifier instead of a keyword badge; Partition and Decoy labels are shorter.
 
 ### Fixes
-- **Custom Rooms** — major rework of custom room handling: rooms are limited to two unique users, the host gets a two-minute reconnect window, expired rooms are destroyed and remaining players redirected, kicked players can't rejoin, creating a new room destroys your previous one, and stale join/update events no longer interrupt the transition into a game. Start Game now validates that both players have an open lobby session.
-- **Slow Deck Switching** — changing the active deck now updates immediately in the UI and is persisted in the background; if saving fails, the previous deck is restored with an error message. Quick Play, invites, and joining games are disabled until the backend has confirmed the selected deck, so you can no longer enter a game with the old deck.
-- **Trash Viewer** — the trash dialog no longer closes automatically after moving a card from the trash to the field; it only closes once the trash is empty.
-- **Effect Targeting Drop Zones** — clickable effect-target prompts are now queued and resolved one after another instead of overlapping; the attacking Digimon is pinned as the effect source during [When Attacking] so hovering a target no longer replaces the attacker's details, and nested drop targets no longer process the same drop multiple times.
-- **Online Player Count & Lobby Sync** — the online counter and player list are calculated from the same set of open, authenticated sessions, closed or duplicate connections no longer inflate the count, presence is reconciled every 30 seconds, and lobby heartbeats are now sent independently every 10 seconds; timed-out connections are closed properly.
-- **Deck Builder Trait Filter** — the Trait filter now uses exact (case-insensitive) matching per trait, so searching "Dragon" no longer matches "Dragonkin".
-- **Editing Decks from /test** — saving changes in the deck builder now refreshes the cached deck, so /test uses the updated deck instead of stale data; you stay in the editor after saving and only return to /test via Back.
-- **Game & Test Page Sizing** — /game and /test now fit the browser viewport with a shared responsive layout: no more horizontal scrolling to see cards, controls and deck previews scale with the window, and chat and card details scroll independently.
+- **Custom Rooms** — fixed several issues where players got stuck in rooms, hosts lost their room after a disconnect, or kicked players could rejoin.
+- **Deck Switching** — fixed the selected deck taking several seconds to apply; you can no longer enter a game with the old deck.
+- **Trash Viewer** — fixed the trash closing automatically after moving a card to the field.
+- **Effect Targeting** — fixed overlapping targeting prompts and the attacker's card details being replaced while resolving attack effects.
+- **Online Player Count** — fixed the online counter and player list showing wrong numbers or stale players.
+- **Deck Builder Trait Filter** — fixed searches like "Dragon" also matching "Dragonkin".
+- **Editing Decks from /test** — fixed /test using the old deck after saving changes in the deck builder.
+- **Game & Test Page Sizing** — fixed the board not fitting the browser window; no more horizontal scrolling.
 
 ---
 
