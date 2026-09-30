@@ -1,4 +1,4 @@
-## 29.09.2026
+## 30.09.2026
 
 ### Features
 - **Resolving Effects Button** — a new clock button above the emotes lets you show your opponent that you are still resolving effects.
