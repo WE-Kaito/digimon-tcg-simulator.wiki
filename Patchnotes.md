@@ -1,3 +1,10 @@
+## 09.10.2026
+
+### Fixes
+- **Card Image Source** — card images are now loaded from a new image host (web-garage.takaotaku.de); existing cards and starter deck images were migrated so that images no longer go missing.
+
+---
+
 ## 30.09.2026
 
 ### Features
